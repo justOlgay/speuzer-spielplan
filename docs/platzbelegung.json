@@ -1,10 +1,10 @@
 {
  "version": 1,
  "saison": "2026/27",
- "erzeugt": "2026-11-30",
+ "erzeugt": "2026-12-01",
  "stand": {
   "plan": "19.10.2026",
-  "spiele": "30.11.2026"
+  "spiele": "01.12.2026"
  },
  "platz": {
   "kurz": "Mainzer Landstr. 480",
@@ -1374,12 +1374,34 @@
    "feld": "halb"
   },
   {
+   "d": "2026-12-06",
+   "z": "12:00",
+   "t": "e3",
+   "w": "Freundschaftsspiel",
+   "g": "FC Fortuna Frankfurt 5",
+   "nr": "314",
+   "dauer": 60,
+   "ort": "u",
+   "feld": "halb"
+  },
+  {
    "d": "2026-12-10",
    "z": "17:30",
    "t": "e1",
    "w": "Freundschaftsspiel",
    "g": "SC Riedberg V",
    "nr": "302",
+   "dauer": 60,
+   "ort": "u",
+   "feld": "halb"
+  },
+  {
+   "d": "2026-12-13",
+   "z": "12:00",
+   "t": "e3",
+   "w": "Freundschaftsspiel",
+   "g": "Gemaa Tempelsee OF V",
+   "nr": "313",
    "dauer": 60,
    "ort": "u",
    "feld": "halb"
