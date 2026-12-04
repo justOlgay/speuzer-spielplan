@@ -1617,6 +1617,17 @@
   },
   {
    "d": "2027-03-21",
+   "z": "11:30",
+   "t": "d2",
+   "w": "Freundschaftsspiel",
+   "g": "TSG Frankfurter Berg II",
+   "nr": "387",
+   "dauer": 90,
+   "ort": "u",
+   "feld": "ganz"
+  },
+  {
+   "d": "2027-03-21",
    "z": "15:30",
    "t": "herren",
    "w": "Meisterschaft",
