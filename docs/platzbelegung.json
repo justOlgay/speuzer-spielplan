@@ -1,10 +1,10 @@
 {
  "version": 1,
  "saison": "2026/27",
- "erzeugt": "2026-12-07",
+ "erzeugt": "2026-12-08",
  "stand": {
   "plan": "19.10.2026",
-  "spiele": "07.12.2026"
+  "spiele": "08.12.2026"
  },
  "platz": {
   "kurz": "Mainzer Landstr. 480",
@@ -1389,8 +1389,8 @@
    "z": "17:30",
    "t": "e1",
    "w": "Freundschaftsspiel",
-   "g": "SC Riedberg V",
-   "nr": "302",
+   "g": "Gemaa Tempelsee OF III",
+   "nr": "339",
    "dauer": 60,
    "ort": "u",
    "feld": "halb"
@@ -1418,12 +1418,45 @@
    "feld": "halb"
   },
   {
+   "d": "2027-01-21",
+   "z": "17:30",
+   "t": "e1",
+   "w": "Freundschaftsspiel",
+   "g": "Gemaa Tempelsee OF V",
+   "nr": "338",
+   "dauer": 60,
+   "ort": "u",
+   "feld": "halb"
+  },
+  {
+   "d": "2027-01-28",
+   "z": "17:30",
+   "t": "e1",
+   "w": "Freundschaftsspiel",
+   "g": "TuS Makkabi Frankfurt 2",
+   "nr": "341",
+   "dauer": 60,
+   "ort": "u",
+   "feld": "halb"
+  },
+  {
    "d": "2027-01-30",
    "z": "11:00",
    "t": "e2",
    "w": "Freundschaftsspiel",
    "g": "SGK Bad Homburg 2",
    "nr": "215",
+   "dauer": 60,
+   "ort": "u",
+   "feld": "halb"
+  },
+  {
+   "d": "2027-02-04",
+   "z": "17:30",
+   "t": "e1",
+   "w": "Freundschaftsspiel",
+   "g": "SG Rot-Weiss Frankfurt III",
+   "nr": "340",
    "dauer": 60,
    "ort": "u",
    "feld": "halb"

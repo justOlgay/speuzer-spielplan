@@ -30,8 +30,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:540210-302-app@speuzer.sportfreunde04.de
-DTSTAMP:20261207T150339Z
-SEQUENCE:159
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
 DTSTART;TZID=Europe/Berlin:20261210T163000
 DTEND;TZID=Europe/Berlin:20261210T193000
 SUMMARY:Speuzer E1 · Freundschaftsspiel\, Heim gegen SC Riedberg V
@@ -48,9 +48,29 @@ CATEGORIES:Fussball
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:540210-339-app@speuzer.sportfreunde04.de
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
+DTSTART;TZID=Europe/Berlin:20261210T163000
+DTEND;TZID=Europe/Berlin:20261210T193000
+SUMMARY:Speuzer E1 · Freundschaftsspiel\, Heim gegen Gemaa Tempelsee OF 
+ III
+DESCRIPTION:Untertitel (zum Kopieren): Treffpunkt 16:30 Uhr · Anstoß 17
+ :30 Uhr · Heimspiel\nSpeuzer E1 – Gemaa Tempelsee OF III\nTreffpunkt:
+  16:30 Uhr\nAnstoß: 17:30 Uhr\nHeimspiel · Freundschaftsspiel\nSpielst
+ ätte: Mainzer Landstr. 480\, 60326 Frankfurt am Main\nAlle Infos zum Sp
+ iel: https://www.fussball.de/spiel/x/-/spiel/032UDB8I34000000VS5489BUVSA
+ 3K24A\nBitte per Daumen hoch / Fragezeichen / Daumen runter zurückmelde
+ n\, ob euer Kind dabei ist – am besten bis zum Abend vor dem Spiel.
+URL:https://www.fussball.de/spiel/x/-/spiel/032UDB8I34000000VS5489BUVSA3K
+ 24A
+CATEGORIES:Fussball
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:340651-40-app@speuzer.sportfreunde04.de
-DTSTAMP:20261207T150339Z
-SEQUENCE:159
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
 DTSTART;TZID=Europe/Berlin:20261212T123000
 DTEND;TZID=Europe/Berlin:20261212T153000
 SUMMARY:Speuzer E1 · Auswärts bei SG Bornheim / GW 1
@@ -69,8 +89,8 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:540210-301-app@speuzer.sportfreunde04.de
-DTSTAMP:20261207T150339Z
-SEQUENCE:159
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
 DTSTART;TZID=Europe/Berlin:20261217T163000
 DTEND;TZID=Europe/Berlin:20261217T193000
 SUMMARY:Speuzer E1 · Freundschaftsspiel\, Heim gegen TSG Niederrad 1898 
@@ -88,9 +108,69 @@ CATEGORIES:Fussball
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:540210-338-app@speuzer.sportfreunde04.de
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
+DTSTART;TZID=Europe/Berlin:20270121T163000
+DTEND;TZID=Europe/Berlin:20270121T193000
+SUMMARY:Speuzer E1 · Freundschaftsspiel\, Heim gegen Gemaa Tempelsee OF 
+ V
+DESCRIPTION:Untertitel (zum Kopieren): Treffpunkt 16:30 Uhr · Anstoß 17
+ :30 Uhr · Heimspiel\nSpeuzer E1 – Gemaa Tempelsee OF V\nTreffpunkt: 1
+ 6:30 Uhr\nAnstoß: 17:30 Uhr\nHeimspiel · Freundschaftsspiel\nSpielstä
+ tte: Mainzer Landstr. 480\, 60326 Frankfurt am Main\nAlle Infos zum Spie
+ l: https://www.fussball.de/spiel/x/-/spiel/032UDAV7CG000000VS5489BUVSA3K
+ 24A\nBitte per Daumen hoch / Fragezeichen / Daumen runter zurückmelden\
+ , ob euer Kind dabei ist – am besten bis zum Abend vor dem Spiel.
+URL:https://www.fussball.de/spiel/x/-/spiel/032UDAV7CG000000VS5489BUVSA3K
+ 24A
+CATEGORIES:Fussball
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:540210-341-app@speuzer.sportfreunde04.de
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
+DTSTART;TZID=Europe/Berlin:20270128T163000
+DTEND;TZID=Europe/Berlin:20270128T193000
+SUMMARY:Speuzer E1 · Freundschaftsspiel\, Heim gegen TuS Makkabi Frankfu
+ rt 2
+DESCRIPTION:Untertitel (zum Kopieren): Treffpunkt 16:30 Uhr · Anstoß 17
+ :30 Uhr · Heimspiel\nSpeuzer E1 – TuS Makkabi Frankfurt 2\nTreffpunkt
+ : 16:30 Uhr\nAnstoß: 17:30 Uhr\nHeimspiel · Freundschaftsspiel\nSpiels
+ tätte: Mainzer Landstr. 480\, 60326 Frankfurt am Main\nAlle Infos zum S
+ piel: https://www.fussball.de/spiel/x/-/spiel/032UDBM7NG000000VS5489BUVS
+ A3K24A\nBitte per Daumen hoch / Fragezeichen / Daumen runter zurückmeld
+ en\, ob euer Kind dabei ist – am besten bis zum Abend vor dem Spiel.
+URL:https://www.fussball.de/spiel/x/-/spiel/032UDBM7NG000000VS5489BUVSA3K
+ 24A
+CATEGORIES:Fussball
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:540210-340-app@speuzer.sportfreunde04.de
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
+DTSTART;TZID=Europe/Berlin:20270204T163000
+DTEND;TZID=Europe/Berlin:20270204T193000
+SUMMARY:Speuzer E1 · Freundschaftsspiel\, Heim gegen SG Rot-Weiss Ffm. I
+ II
+DESCRIPTION:Untertitel (zum Kopieren): Treffpunkt 16:30 Uhr · Anstoß 17
+ :30 Uhr · Heimspiel\nSpeuzer E1 – SG Rot-Weiss Ffm. III\nTreffpunkt: 
+ 16:30 Uhr\nAnstoß: 17:30 Uhr\nHeimspiel · Freundschaftsspiel\nSpielst
+ ätte: Mainzer Landstr. 480\, 60326 Frankfurt am Main\nAlle Infos zum Sp
+ iel: https://www.fussball.de/spiel/x/-/spiel/032UDBFMHK000000VS5489BUVSA
+ 3K24A\nBitte per Daumen hoch / Fragezeichen / Daumen runter zurückmelde
+ n\, ob euer Kind dabei ist – am besten bis zum Abend vor dem Spiel.
+URL:https://www.fussball.de/spiel/x/-/spiel/032UDBFMHK000000VS5489BUVSA3K
+ 24A
+CATEGORIES:Fussball
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:340651-44-app@speuzer.sportfreunde04.de
-DTSTAMP:20261207T150339Z
-SEQUENCE:159
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
 DTSTART;TZID=Europe/Berlin:20270213T103000
 DTEND;TZID=Europe/Berlin:20270213T133000
 SUMMARY:Speuzer E1 · Auswärts bei TSG Frankfurter Berg I
@@ -109,8 +189,8 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:340651-49-app@speuzer.sportfreunde04.de
-DTSTAMP:20261207T150339Z
-SEQUENCE:159
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
 DTSTART;TZID=Europe/Berlin:20270220T110000
 DTEND;TZID=Europe/Berlin:20270220T140000
 SUMMARY:Speuzer E1 · Heim gegen TSG Frankfurter Berg I
@@ -129,8 +209,8 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:340651-54-app@speuzer.sportfreunde04.de
-DTSTAMP:20261207T150339Z
-SEQUENCE:159
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
 DTSTART;TZID=Europe/Berlin:20270227T090000
 DTEND;TZID=Europe/Berlin:20270227T120000
 SUMMARY:Speuzer E1 · Auswärts bei Spvgg. Oberrad
@@ -149,8 +229,8 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:340651-57-app@speuzer.sportfreunde04.de
-DTSTAMP:20261207T150339Z
-SEQUENCE:159
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
 DTSTART;TZID=Europe/Berlin:20270306T110000
 DTEND;TZID=Europe/Berlin:20270306T140000
 SUMMARY:Speuzer E1 · Heim gegen FV 09 Eschersheim I
@@ -169,8 +249,8 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:340651-64-app@speuzer.sportfreunde04.de
-DTSTAMP:20261207T150339Z
-SEQUENCE:159
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
 DTSTART;TZID=Europe/Berlin:20270313T091500
 DTEND;TZID=Europe/Berlin:20270313T121500
 SUMMARY:Speuzer E1 · Auswärts bei BSC SW 1919 Ffm. 1
@@ -189,8 +269,8 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:340651-66-app@speuzer.sportfreunde04.de
-DTSTAMP:20261207T150339Z
-SEQUENCE:159
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
 DTSTART;TZID=Europe/Berlin:20270410T110000
 DTEND;TZID=Europe/Berlin:20270410T140000
 SUMMARY:Speuzer E1 · Heim gegen Spvgg. Kickers 1916 1
@@ -209,8 +289,8 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:340651-74-app@speuzer.sportfreunde04.de
-DTSTAMP:20261207T150339Z
-SEQUENCE:159
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
 DTSTART;TZID=Europe/Berlin:20270417T090000
 DTEND;TZID=Europe/Berlin:20270417T120000
 SUMMARY:Speuzer E1 · Auswärts bei TG Sachsenhausen I
@@ -229,8 +309,8 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:340651-77-app@speuzer.sportfreunde04.de
-DTSTAMP:20261207T150339Z
-SEQUENCE:159
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
 DTSTART;TZID=Europe/Berlin:20270424T110000
 DTEND;TZID=Europe/Berlin:20270424T140000
 SUMMARY:Speuzer E1 · Heim gegen SV Blau-Gelb FFM 1
@@ -249,8 +329,8 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:340651-85-app@speuzer.sportfreunde04.de
-DTSTAMP:20261207T150339Z
-SEQUENCE:159
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
 DTSTART;TZID=Europe/Berlin:20270515T110000
 DTEND;TZID=Europe/Berlin:20270515T140000
 SUMMARY:Speuzer E1 · Heim gegen SG Bornheim / GW 1
@@ -269,8 +349,8 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:340651-89-app@speuzer.sportfreunde04.de
-DTSTAMP:20261207T150339Z
-SEQUENCE:159
+DTSTAMP:20261208T060523Z
+SEQUENCE:160
 DTSTART;TZID=Europe/Berlin:20270522T110000
 DTEND;TZID=Europe/Berlin:20270522T140000
 SUMMARY:Speuzer E1 · Heim gegen SG Rot-Weiss Ffm.
