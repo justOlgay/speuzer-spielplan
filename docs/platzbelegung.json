@@ -1429,6 +1429,17 @@
    "feld": "halb"
   },
   {
+   "d": "2026-12-19",
+   "z": "11:30",
+   "t": "e2",
+   "w": "Freundschaftsspiel",
+   "g": "FC Germania 08 Dörnigheim 2",
+   "nr": "352",
+   "dauer": 60,
+   "ort": "u",
+   "feld": "halb"
+  },
+  {
    "d": "2027-01-21",
    "z": "17:30",
    "t": "e1",
@@ -1457,6 +1468,17 @@
    "w": "Freundschaftsspiel",
    "g": "SGK Bad Homburg 2",
    "nr": "215",
+   "dauer": 60,
+   "ort": "u",
+   "feld": "halb"
+  },
+  {
+   "d": "2027-01-31",
+   "z": "12:00",
+   "t": "e3",
+   "w": "Freundschaftsspiel",
+   "g": "SpVgg 05/99 Bomber HG 3",
+   "nr": "351",
    "dauer": 60,
    "ort": "u",
    "feld": "halb"
